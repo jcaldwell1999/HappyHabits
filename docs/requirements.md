@@ -7,6 +7,18 @@ A habit tracker that uses a score based system. Each habit has it's own weightin
 ## Target Users
 
 Most likely neurodivergent and young people. People who might struggle with overwhelm, time management, or low energy / mood.
+- People who struggle with rigid routines.
+- People who feel overwhelmed by long lists
+- People who struggle to prioritise important activities.
+- People whose energy, commitments and available time vary throughout the week.
+- People who abandon habit trackers after breaking streaks, or failing.
+- People who are in a rut and just need some momentum.
+- People who go all or nothing and tend to burn out.
+
+## Product Principles
+- Flexibility: Users don't need to follow an identical routine every day, or get everything done, to make meaningful progress.
+- Prioritisation: IMportant activities should contribute more towards goals than smaller activities.
+- Sustainability: The system should enourage consistency without punishing users for needing rest or experiencing setbacks.
 
 ## Functional Requirements
 
@@ -25,6 +37,7 @@ Most likely neurodivergent and young people. People who might struggle with over
 
 ## Out of Scope
 
+- Visual representation of progress, such as growing a garden.
 - AI integration
 - Subscriptions
 - Advanced analytics
